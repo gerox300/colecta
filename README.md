@@ -31,4 +31,4 @@ Colecta avisa sola cuando hay una versión nueva y la instala con un clic. Tu bi
 - MP3: [LAME](https://lame.sourceforge.io), licencia LGPL.
 - Lectura de audio: [Symphonia](https://github.com/pdeljanov/Symphonia) y [Lofty](https://github.com/Serial-ATA/lofty-rs).
 - Hecha con [Tauri](https://tauri.app).
-- Tipografías con licencia SIL Open Font: Archivo, Chakra Petch, Doto, IBM Plex Mono, Jura, Saira, Shippori Mincho y Space Mono.
+- Tipografías con licencia SIL Open Font: Archivo, Chakra Petch, Doto, IBM Plex Mono, Jura, Saira y Space Mono.
